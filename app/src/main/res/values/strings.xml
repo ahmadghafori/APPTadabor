@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">tadabor</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="home">صفحه اصلی</string>
+    <string name="vitrin">ویترین</string>
+    <string name="program">برنامک ها</string>
+    <string name="notif">پیغام ها</string>
+    <string name="search">جست و جو</string>
+    <string name="profile">پروفایل</string>
+    <string name="cermany">مراسمات</string>
+    <string name="archive">آرشیو</string>
+    <string name="reportcampin">سوابق مشارکت</string>
+    <string name="handsel">کمک های مردمی</string>
+    <string name="back">بازگشت</string>
+    <string name="Tadabor">تدبر</string>
+    <string name="Media">مدیا</string>
+    <string name="Person">اشخاص</string>
+    <string name="Titel">موضوعات</string>
+    <string name="Report">گزارش تردد</string>
+    <string name="ManageIO">مدیریت تردد</string>
+    <string name="SaveBasket">مدیریت سبدها</string>
+    <string name="ReportPyment">پیگیری خرید</string>
+    <string name="ProductGrouop">دسته بندی</string>
+    <string name="Shoping">فروشگاه</string>
+    <string name="commingsoon">به زودی</string>
+    <string name="program_media">رسانه</string>
+    <string name="program_cermany">مراسمات</string>
+    <string name="program_payment">قرارگاه</string>
+    <string name="program_tadaborquran">تدبری در قرآن</string>
+    <string name="program_shop">فروشگاه</string>
+    <string name="program_io">ورود و خروج</string>
+    <string name="nofinde_line1">اطلاعاتی برای نمایش وجود ندارد</string>
+    <string name="nofinde_line2">لطفا متن جست و جوی خود را کامل کنید</string>
+    <string name="editbox_sherch">جست وجو</string>
+    <string name="Lable_StartDateCermany">تاریخ شروع مراسم :</string>
+    <string name="Lable_StartTimeCermany">ساعت شروع :</string>
+    <string name="inputphonenumber">لطفا شماره تماس خود را وارد کنید</string>
+    <string name="startphonenumber">+98</string>
+    <string name="login">ورود</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".ui.program.ProgramFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingTop="@dimen/navigation_height"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:gravity="center_horizontal">
+
+                <LinearLayout
+                    android:id="@+id/StartMedia"
+                    android:layout_width="@dimen/icon_size_program"
+                    android:layout_height="@dimen/icon_size_program"
+                    android:layout_margin="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:background="@drawable/item_program_icon">
+
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:background="@drawable/icon_program_radio"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/pading_image_text_program"
+                        android:text="@string/program_media"
+                        android:gravity="center"
+                        android:textColor="#264653"
+                        style="@style/Text_Bold"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/StartCermany"
+                    android:layout_width="@dimen/icon_size_program"
+                    android:layout_height="@dimen/icon_size_program"
+                    android:layout_margin="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:background="@drawable/item_program_icon">
+
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:background="@drawable/icon_program_cermany"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/pading_image_text_program"
+                        android:text="@string/program_cermany"
+                        android:gravity="center"
+                        android:textColor="#264653"
+                        style="@style/Text_Bold"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/StartHandsel"
+                    android:layout_width="@dimen/icon_size_program"
+                    android:layout_height="@dimen/icon_size_program"
+                    android:layout_margin="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:background="@drawable/item_program_icon">
+
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:background="@drawable/icon_program_payment"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/pading_image_text_program"
+                        android:text="@string/program_payment"
+                        android:gravity="center"
+                        android:textColor="#264653"
+                        style="@style/Text_Bold"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:gravity="center_horizontal">
+
+                <LinearLayout
+                    android:id="@+id/StartQuran"
+                    android:layout_width="@dimen/icon_size_program"
+                    android:layout_height="@dimen/icon_size_program"
+                    android:layout_margin="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:background="@drawable/item_program_icon">
+
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:background="@drawable/icon_program_tadaborquran"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/pading_image_text_program"
+                        android:text="@string/program_tadaborquran"
+                        android:gravity="center"
+                        android:textColor="#264653"
+                        style="@style/Text_Bold"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/StartShop"
+                    android:layout_width="@dimen/icon_size_program"
+                    android:layout_height="@dimen/icon_size_program"
+                    android:layout_margin="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:background="@drawable/item_program_icon">
+
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:background="@drawable/icon_program_shop"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/pading_image_text_program"
+                        android:text="@string/program_shop"
+                        android:gravity="center"
+                        android:textColor="#264653"
+                        style="@style/Text_Bold"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/StartCampaign"
+                    android:layout_width="@dimen/icon_size_program"
+                    android:layout_height="@dimen/icon_size_program"
+                    android:layout_margin="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:background="@drawable/item_program_icon">
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="50dp"
+                        android:background="@drawable/icon_tsbih"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:text="پویش ها"
+                        android:gravity="center"
+                        android:textColor="#264653"
+                        style="@style/Text_Bold"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:gravity="center_horizontal">
+                <LinearLayout
+                    android:id="@+id/StartIO"
+                    android:layout_width="@dimen/icon_size_program"
+                    android:layout_height="@dimen/icon_size_program"
+                    android:alpha="0.3"
+                    android:layout_margin="10dp"
+                    android:visibility="invisible"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:background="@drawable/item_program_icon">
+
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:background="@drawable/icon_program_io"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/pading_image_text_program"
+                        android:text="@string/program_io"
+                        android:gravity="center"
+                        android:textColor="@color/purple"
+                        style="@style/Text_Bold"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

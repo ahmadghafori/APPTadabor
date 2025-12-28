@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- رنگ وسط (نیمه شفاف) -->
+    <solid android:color="#30E9C46A" />
+
+    <!-- رنگ دور (کامل) -->
+    <stroke
+        android:width="@dimen/border_size_label"
+        android:color="#E9C46A" />
+
+    <!-- گوشه‌های گرد -->
+    <corners android:radius="@dimen/border_corners_program_icon"/>
+</shape>

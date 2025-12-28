@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <LinearLayout
+        android:id="@+id/navigation_vitrin"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/navigation_height"
+        android:gravity="right|center"
+        android:paddingBottom="5dp"
+        android:paddingTop="5dp"
+        android:paddingLeft="15dp"
+        android:paddingRight="15dp"
+        android:background="@drawable/item_navigation">
+
+        <ImageView
+            android:id="@+id/image_navigation_profile"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:padding="0dp"
+            android:clipToOutline="true"
+            android:background="@drawable/item_circle_profile"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="0.2"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="left|center_vertical"
+            android:layout_marginRight="5dp"
+            android:layout_marginLeft="5dp">
+
+            <TextView
+                android:id="@+id/textview_navigation_username"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="کاربر ناشناس"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textColor="@color/black"
+                style="@style/Description_Bold"/>
+
+            <TextView
+                android:id="@+id/textview_navigation_usertype"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="کاربر سامانه"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textColor="@color/black_opacity_60"
+                style="@style/Description_Normal"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="0.5"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="right|center_vertical"
+            android:layout_marginRight="5dp">
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/image_navigation_logo"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:padding="0dp"
+            android:clipToOutline="true"
+            android:background="@drawable/icon_basket"/>
+
+    </LinearLayout>
+
+</merge>

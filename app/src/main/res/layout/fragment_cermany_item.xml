@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".program.Cermany.ui.item.CermanyItem">
+
+    <FrameLayout
+        android:id="@+id/framelayout_cermany_cermanyitem_sliderpanel"
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:gravity="center"
+        android:paddingTop="@dimen/navigation_height">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_horizontal|top">
+
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/viewPager_cermany_cermanyitem_slider"
+                android:layout_width="match_parent"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical"
+                android:background="@android:color/transparent"
+                android:layout_height="185dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:paddingRight="20dp"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical"
+                android:gravity="right|center_vertical"
+                android:background="@android:color/transparent"
+                android:layout_height="185dp">
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="bottom|center_horizontal">
+
+            <TextView
+                android:id="@+id/textview_cermany_cermanyitem_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingBottom="8dp"
+                android:paddingTop="8dp"
+                android:paddingRight="10dp"
+                android:paddingLeft="10dp"
+                android:background="@drawable/item_lable_date_cermany"
+                android:text="26  1403"/>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/LinearLayout_RegisterCermanyItem"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/buttonLoginRegisterItem"
+            android:layout_width="180dp"
+            android:layout_height="40dp"
+            android:text="ثبت نام"
+            android:textSize="15dp"
+            android:textStyle="bold"
+            android:fontFamily="@font/inter"
+            android:textColor="@color/black"
+            android:background="@drawable/item_button_downloadapp"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingTop="10dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="0.15"
+            android:layout_marginLeft="5dp"
+            android:orientation="vertical"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:id="@+id/linerlayout_cermany_cermanyitem_back"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:background="@drawable/icon_back"/>
+
+                <TextView
+                    style="@style/Text_Normal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="مراسمات"
+                    android:textAlignment="center"
+                    android:textColor="@color/black"
+                    tools:ignore="TextSizeCheck" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="5dp"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/videoplaycemany"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/icon_video"/>
+
+                    <TextView
+                        style="@style/Text_Normal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ویدیو"
+                        android:textAlignment="center"
+                        android:textColor="@color/black"
+                        tools:ignore="TextSizeCheck" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/Imageview_Like_cermany"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/icon_faworit"/>
+
+                    <TextView
+                        android:id="@+id/linerlayout_cermany_cermanyitem_CountLike"
+                        style="@style/Text_Normal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="275"
+                        android:textAlignment="center"
+                        android:layout_gravity="center"
+                        android:textColor="@color/black"
+                        tools:ignore="TextSizeCheck" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/Imageview_Save_cermany"
+                        android:layout_width="20dp"
+                        android:layout_height="25dp"
+                        android:background="@drawable/icon_archive"/>
+
+                    <TextView
+                        style="@style/Text_Normal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ذخیره"
+                        android:textAlignment="center"
+                        android:textColor="@color/black"
+                        tools:ignore="TextSizeCheck" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/LinearLayout_Share_cermany"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="25dp"
+                        android:layout_height="25dp"
+                        android:background="@drawable/icon_share"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="0.01"
+            android:paddingTop="80sp"
+            android:paddingBottom="80sp"
+            android:layout_height="match_parent">
+
+            <View
+                android:layout_width="2dp"
+                android:layout_height="match_parent"
+                android:background="@color/blue"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="0.84"
+            android:orientation="vertical"
+            android:layout_marginRight="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_height="match_parent">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:id="@+id/LinearLayout_Cermonyitem_Live"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:visibility="gone"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:background="@drawable/item_surah_info_list"
+                                android:gravity="center"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:textColor="@color/black"
+                                    android:maxLines="1"
+                                    android:ellipsize="end"
+                                    android:text="مراسم در حال برگزاری است برای دیدن مراسم کلیک کنید"
+                                    style="@style/Description_Bold"/>
+
+                                <ImageView
+                                    android:layout_width="30dp"
+                                    android:layout_height="20dp"
+                                    android:layout_marginLeft="5dp"
+                                    android:background="@drawable/icon_live"/>
+
+                            </LinearLayout>
+
+                            <androidx.recyclerview.widget.RecyclerView
+                                android:id="@+id/recyclerview_cermany_Cermonyitem_Live"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:scrollbars="vertical"
+                                android:orientation="vertical"
+                                android:clipToPadding="false"
+                                tools:listitem="@layout/cardview_cermany_item_sourcelive"/>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/LinearLayout_Cermonyitem_startmatch"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:visibility="gone"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:id="@+id/LinearLayout_Cermonyitem_startmatch_link"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:background="@drawable/item_surah_info_list"
+                                android:gravity="center"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:textColor="@color/black"
+                                    android:maxLines="1"
+                                    android:ellipsize="end"
+                                    android:text="برای شرکت در مسابقه کلیک کنید"
+                                    style="@style/Description_Bold"/>
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/LinearLayout_Cermonyitem_winer"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:visibility="gone"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:background="@drawable/item_surah_info_list"
+                                android:gravity="center"
+                                android:orientation="horizontal">
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_weight="0.8"
+                                    android:paddingLeft="20dp"
+                                    android:orientation="horizontal"
+                                    android:gravity="center_vertical"
+                                    android:layout_height="match_parent">
+
+                                    <ImageView
+                                        android:id="@+id/ImageView_cermany_winner1"
+                                        android:layout_width="30dp"
+                                        android:layout_height="30dp"
+                                        android:background="@drawable/item_cermany_live_person"/>
+
+                                    <ImageView
+                                        android:id="@+id/ImageView_cermany_winner2"
+                                        android:layout_width="30dp"
+                                        android:layout_height="30dp"
+                                        android:layout_marginLeft="-15dp"
+                                        android:background="@drawable/item_cermany_live_person"/>
+
+                                    <ImageView
+                                        android:id="@+id/ImageView_cermany_winner3"
+                                        android:layout_width="30dp"
+                                        android:layout_height="30dp"
+                                        android:layout_marginLeft="-15dp"
+                                        android:background="@drawable/item_cermany_live_person"/>
+
+                                    <ImageView
+                                        android:id="@+id/ImageView_cermany_winner4"
+                                        android:layout_width="30dp"
+                                        android:layout_height="30dp"
+                                        android:layout_marginLeft="-15dp"
+                                        android:background="@drawable/item_cermany_live_person"/>
+
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_marginRight="20dp"
+                                    android:layout_width="100dp"
+                                    android:layout_height="30dp"
+                                    android:gravity="center"
+                                    android:orientation="horizontal"
+                                    android:background="@drawable/item_button_list_winer">
+
+                                    <TextView
+                                        android:layout_width="0dp"
+                                        android:layout_weight="0.4"
+                                        android:layout_height="wrap_content"
+                                        android:text="برندگان"
+                                        style="@style/Text_Bold"/>
+
+                                    <ImageView
+                                        android:layout_width="15dp"
+                                        android:layout_height="15dp"
+                                        android:layout_marginRight="10dp"
+                                        android:layout_marginLeft="10dp"
+                                        android:background="@drawable/icon_wineropen"/>
+
+                                </LinearLayout>
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/textview_cermany_cermanyitem_title"
+                        style="@style/Text_Bold"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="سی و سومین مراسم چله تدبر در زیارت عاشورا"
+                        android:textColor="@color/black"
+                        tools:ignore="TextSizeCheck" />
+
+                    <TextView
+                        android:id="@+id/textview_cermany_cermanyitem_description"
+                        style="@style/Description_Normal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="سی و سومین مراسم چله تدبر در زیارت عاشورا"
+                        android:textColor="@color/black_opacity_60"
+                        tools:ignore="TextSizeCheck" />
+
+                    <WebView
+                        android:id="@+id/textview_cermany_cermanyitem_body"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="16dp"
+                        android:background="@android:color/white"
+                        android:scrollbars="none" />
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerview_cermany_item_taglist"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:scrollbars="vertical"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginBottom="10dp"
+                        android:clipToPadding="false"
+                        tools:listitem="@layout/cardview_product_tag"/>
+
+                </LinearLayout>
+
+            </ScrollView>
+            
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,21 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- پس زمینه (خاکستری E4E4E4) -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp" />
+            <solid android:color="#E4E4E4" />
+        </shape>
+    </item>
+
+    <!-- نوار پیشرفت (طلایی E9C46A) -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape android:shape="rectangle">
+                <corners android:radius="4dp" />
+                <solid android:color="#E9C46A" />
+            </shape>
+        </clip>
+    </item>
+
+</layer-list>

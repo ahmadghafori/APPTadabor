@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:fillViewport="true">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/CardView_cardview_cermany"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="5dp"
+        app:cardBackgroundColor="@color/white">
+
+        <FrameLayout
+            android:id="@+id/framelayout_carditem_cermany_livecomminsoon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="visible">
+
+            <LinearLayout
+                android:id="@+id/linerlayout_cardview_cermany_live"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_margin="10dp"
+                android:background="@drawable/item_cermany_info">
+
+                <TextView
+                    android:id="@+id/textview_cardview_cermany_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:gravity="center"
+                    android:lineSpacingExtra="4dp"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:background="@drawable/item_cermany_live_title"
+                    android:text="چهل روز با تدیر در زیارت عاشورا جلسه  سی و نهم"
+                    android:textColor="@color/black"
+                    style="@style/Text_Bold"/>
+
+                <TextView
+                    android:id="@+id/textview_cardview_cermany_des"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:gravity="right|center_vertical"
+                    android:layout_marginTop="5dp"
+                    android:padding="5dp"
+                    android:lineSpacingExtra="4dp"
+                    android:maxLines="3"
+                    android:ellipsize="end"
+                    android:text="ما در این مراسم با تفکر در آیات زیارت عاشورا سعی داریم بار معنایی و روح ادعیه را درک کرده و زندگی را بر پایه این ادراک پایه گذاری کنیم در جلسه سی و نهم سعی شده"
+                    android:textColor="@color/black"
+                    style="@style/Text_Normal"/>
+
+                <LinearLayout
+                    android:id="@+id/LinearLayout_RegisterCermany"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="10dp"
+                    android:visibility="gone"
+                    android:gravity="center">
+
+                    <Button
+                        android:id="@+id/buttonLoginRegister"
+                        android:layout_width="110dp"
+                        android:layout_height="35dp"
+                        android:text="ثبت نام"
+                        android:textSize="15dp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/inter"
+                        android:textColor="@color/black"
+                        android:background="@drawable/item_button_downloadapp"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="right|center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:padding="5dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="0.3"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:paddingLeft="10dp"
+                        android:gravity="left|center_vertical">
+
+                        <ImageView
+                            android:id="@+id/imageview_cardview_cermany_favorite"
+                            android:layout_width="15dp"
+                            android:layout_height="15dp"
+                            android:background="@drawable/icon_faworit"/>
+
+                        <ImageView
+                            android:id="@+id/imageview_cardview_cermany_archive"
+                            android:layout_width="10dp"
+                            android:layout_height="15dp"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/icon_archive"/>
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/textview_cardview_cermany_starttime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:lineSpacingExtra="4dp"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:padding="2dp"
+                        android:layout_marginRight="2dp"
+                        android:text="14:20"
+                        android:textColor="@color/black"
+                        style="@style/Description_Bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:lineSpacingExtra="4dp"
+                        android:padding="2dp"
+                        android:layout_marginRight="2dp"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:text="@string/Lable_StartTimeCermany"
+                        android:textColor="@color/black"
+                        style="@style/Description_Normal"/>
+
+                    <TextView
+                        android:id="@+id/textview_cardview_cermany_startdate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:lineSpacingExtra="4dp"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:padding="2dp"
+                        android:layout_marginRight="2dp"
+                        android:text="1403/07/10"
+                        android:textColor="@color/black"
+                        style="@style/Description_Bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:lineSpacingExtra="4dp"
+                        android:padding="2dp"
+                        android:layout_marginRight="2dp"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:text="@string/Lable_StartDateCermany"
+                        android:textColor="@color/black"
+                        style="@style/Description_Normal"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:orientation="horizontal"
+                    android:gravity="left">
+
+                    <FrameLayout
+                        android:layout_width="70dp"
+                        android:layout_height="95dp"
+                        android:layout_marginLeft="10dp">
+
+                        <ImageView
+                            android:id="@+id/imageview_carditem_cermany_image"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:clipToOutline="true"
+                            android:scaleType="centerCrop" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/item_image_cermany_live"/>
+
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:gravity="right">
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/recyclerview_cermany_person"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minWidth="250dp"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical"
+                            android:clipToPadding="false"
+                            android:scrollbars="vertical"
+                            tools:listitem="@layout/cardview_cermany_live_item"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="230dp"
+                android:gravity="bottom|center_horizontal">
+
+                <LinearLayout
+                    android:id="@+id/linerlayout_carditem_cermany_box_comminsson"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/item_lable_live"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="به زودی"
+                        android:layout_marginRight="5dp"
+                        android:textColor="@color/black"
+                        style="@style/Text_Normal"/>
+
+                    <ImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:background="@drawable/icon_watch_purple"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linerlayout_carditem_cermany_box_live"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/item_lable_live"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="در حال برگزاری"
+                        android:layout_marginRight="5dp"
+                        android:textColor="@color/black"
+                        style="@style/Text_Normal"/>
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="15dp"
+                        android:background="@drawable/icon_live"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/framelayout_carditem_cermany_history"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_margin="10dp"
+                android:background="@drawable/item_cermany_info">
+
+                <LinearLayout
+                    android:id="@+id/framelayout_carditem_cermany_historyitem"
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:gravity="right|center_vertical"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:gravity="right|center_vertical"
+                        android:layout_margin="10dp">
+
+                        <TextView
+                            android:id="@+id/textview_carditem_cermany_history_name"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="2dp"
+                            android:lineSpacingExtra="4dp"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+                            android:textColor="@color/black"
+                            style="@style/Text_Normal"
+                            android:text="حجت ا"/>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="right|center_vertical">
+
+                            <ImageView
+                                android:layout_width="12dp"
+                                android:layout_height="12dp"
+                                android:background="@drawable/icon_calender"/>
+
+                            <TextView
+                                android:id="@+id/textview_carditem_cermany_history_date"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="2dp"
+                                android:layout_marginRight="4dp"
+                                android:lineSpacingExtra="4dp"
+                                android:maxLines="1"
+                                android:ellipsize="end"
+                                android:textColor="@color/black"
+                                style="@style/Description_Normal"
+                                android:text="1403/07/09"/>
+
+                            <ImageView
+                                android:layout_width="12dp"
+                                android:layout_height="12dp"
+                                android:background="@drawable/icon_watch_blue"/>
+
+                            <TextView
+                                android:id="@+id/textview_carditem_cermany_history_time"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="2dp"
+                                android:layout_marginRight="4dp"
+                                android:lineSpacingExtra="4dp"
+                                android:maxLines="1"
+                                android:ellipsize="end"
+                                android:textColor="@color/black"
+                                style="@style/Description_Normal"
+                                android:text="12:20"/>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <FrameLayout
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:layout_marginRight="10dp">
+
+                        <de.hdodenhof.circleimageview.CircleImageView
+                            android:id="@+id/circleimageView_carditem_cermany_history_avatar"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:scaleType="centerCrop" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/item_image_cermany_history"/>
+
+                    </FrameLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:gravity="center"
+                    android:background="@drawable/item_cermany_info_tools">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="2.5"
+                        android:gravity="center"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageview_carditem_cermany_history_faworit"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:background="@drawable/icon_faworit"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="2.5"
+                        android:visibility="gone"
+                        android:gravity="center"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageview_carditem_cermany_history_video"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:background="@drawable/icon_video"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="2.5"
+                        android:gravity="center"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageview_carditem_cermany_history_share"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:background="@drawable/icon_share"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="2.5"
+                        android:gravity="center"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageview_carditem_cermany_history_archive"
+                            android:layout_width="15dp"
+                            android:layout_height="20dp"
+                            android:background="@drawable/icon_archive"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.core.widget.NestedScrollView>

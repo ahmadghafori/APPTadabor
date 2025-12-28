@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_shop_back"
+        android:icon="@drawable/icon_back"
+        android:title="@string/back"/>
+
+    <item
+        android:id="@+id/menu_shop_shop"
+        android:icon="@drawable/icon_program_shop"
+        android:title="@string/Shoping"/>
+
+    <item
+        android:id="@+id/menu_shop_productgroup"
+        android:icon="@drawable/icon_program"
+        android:title="@string/ProductGrouop" />
+
+    <item
+        android:id="@+id/menu_shop_reportpyment"
+        android:icon="@drawable/icon_reportpyment"
+        android:title="@string/ReportPyment" />
+
+    <item
+        android:id="@+id/menu_shop_savebasket"
+        android:icon="@drawable/icon_svaebasket"
+        android:title="@string/SaveBasket" />
+
+</menu>

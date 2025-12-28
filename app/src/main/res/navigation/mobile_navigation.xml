@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation">
+
+    <fragment
+        android:id="@+id/navigation_vitrin"
+        android:name="ir.app.tadabor.ui.vitrin.VitrinFragment"
+        tools:layout="@layout/fragment_vitrin">
+        <action
+            android:id="@+id/action_navigation_vitrin_to_navigation_program"
+            app:destination="@id/navigation_program" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_program"
+        android:name="ir.app.tadabor.ui.program.ProgramFragment"
+        android:label="@string/title_dashboard"
+        tools:layout="@layout/fragment_program" >
+        <action
+            android:id="@+id/action_navigation_program_to_navigation_notif"
+            app:destination="@id/navigation_notif" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_notif"
+        android:name="ir.app.tadabor.ui.notif.NotifFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_notif" >
+        <action
+            android:id="@+id/action_navigation_notif_to_navigation_search"
+            app:destination="@id/navigation_search" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_search"
+        android:name="ir.app.tadabor.ui.search.SearchFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_search" />
+
+</navigation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/border_corners_label_cermany_date"/>
+            <stroke android:color="@color/yellow" android:width="@dimen/border_size_label"/>
+        </shape>
+    </item>
+</selector>

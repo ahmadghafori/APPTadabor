@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:gravity="center"
+    android:orientation="horizontal">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/TopNewsCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="5dp"
+        app:cardBackgroundColor="@color/white">
+
+        <LinearLayout
+            android:layout_width="180dp"
+            android:layout_height="300dp"
+            android:layout_margin="5dp"
+            android:padding="5dp"
+            android:gravity="center_horizontal"
+            android:background="@drawable/item_news_info"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/imageview_carditem_product_image"
+                android:layout_width="match_parent"
+                android:layout_height="133dp"
+                android:background="@drawable/item_image_news_info"
+                android:clipToOutline="true"
+                android:scaleType="centerCrop"
+                android:src="@color/black" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/textview_carditem_product_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:text="تدبر در قرآن"
+                    android:textColor="@color/black"
+                    style="@style/Text_Bold"/>
+
+                <TextView
+                    android:id="@+id/textview_carditem_product_des"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:text="تفکر و تدبر در آیات قرآن یکی از مهم "
+                    android:textColor="@color/black"
+                    style="@style/Description_Normal"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="20dp"
+                    android:orientation="horizontal"
+                    android:gravity="right">
+
+                    <TextView
+                        android:id="@+id/textview_carditem_product_offer"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.2"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:maxLines="2"
+                        android:ellipsize="end"
+                        android:gravity="left|center"
+                        android:text="10%"
+                        android:textColor="@color/black"
+                        style="@style/Description_Bold"/>
+
+                    <TextView
+                        android:id="@+id/textview_carditem_product_rate"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.3"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:maxLines="2"
+                        android:ellipsize="end"
+                        android:gravity="right|center"
+                        android:text="345 (4/3)"
+                        android:textColor="@color/black"
+                        style="@style/Description_Normal"/>
+
+                    <ImageView
+                        android:layout_width="19dp"
+                        android:layout_height="19dp"
+                        android:background="@drawable/icon_ratestar"/>
+
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerview_carditem_product_tag"
+                    android:layout_width="wrap_content"
+                    android:minWidth="500dp"
+                    android:layout_height="31dp"
+                    android:layout_marginTop="5dp"
+                    android:scrollbars="horizontal"
+                    android:orientation="horizontal"
+                    tools:listitem="@layout/cardview_product_tag"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="5dp"
+                    android:paddingRight="5dp"
+                    android:layout_marginTop="5dp"
+                    android:gravity="left"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"
+                        android:orientation="horizontal"
+                        android:gravity="left">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="2"
+                            android:ellipsize="end"
+                            android:layout_marginRight="1dp"
+                            android:text="ت"
+                            android:textColor="@color/black"
+                            style="@style/Description_Normal"/>
+
+                        <TextView
+                            android:id="@+id/textview_carditem_product_afterprice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="2"
+                            android:ellipsize="end"
+                            android:text="135,000"
+                            android:layout_marginRight="1dp"
+                            android:textColor="@color/black"
+                            style="@style/Description_Normal"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"
+                        android:orientation="horizontal"
+                        android:gravity="left">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="2"
+                            android:ellipsize="end"
+                            android:layout_marginRight="1dp"
+                            android:text="ت"
+                            android:textColor="@color/black"
+                            style="@style/Description_Normal"/>
+
+                        <TextView
+                            android:id="@+id/textview_carditem_product_beforprice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="2"
+                            android:ellipsize="end"
+                            android:text="135,000"
+                            android:textColor="@color/black"
+                            style="@style/Description_Normal"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

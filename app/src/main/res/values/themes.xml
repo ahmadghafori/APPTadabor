@@ -1,0 +1,108 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:fontFamily">@font/shabnam</item> <!-- یا حذفش کن اگه نداری -->
+        <item name="android:forceDarkAllowed" tools:ignore="NewApi">false</item>
+    </style>
+
+    <!-- Base application theme. -->
+    <style name="HiddenTitleTheme" parent="Theme.Design.NoActionBar">
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="fontFamily">@font/shabnam</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:forceDarkAllowed" tools:ignore="NewApi">false</item>
+    </style>
+
+    <!--  Sureh Style  -->
+
+    <style name="SurehName" parent="android:Widget.TextView">
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">18dp</item>
+        <item name="android:fontFamily">@font/surahnames</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <style name="SurehTransalte" parent="android:Widget.TextView">
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">12dp</item>
+        <item name="android:fontFamily">@font/surahnames</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <!--  Text Style  -->
+
+    <style name="Title_Bold_big" parent="android:Widget.TextView">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">18dp</item>
+        <item name="android:fontFamily">@font/shabnam_bold</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <style name="Title_Bold" parent="android:Widget.TextView">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/font_size_title</item>
+        <item name="android:fontFamily">@font/shabnam_bold</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <style name="Title_Normal" parent="android:Widget.TextView">
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">@dimen/font_size_title</item>
+        <item name="android:fontFamily">@font/shabnam</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <!--*************************************-->
+
+    <style name="Text_Normal" parent="android:Widget.TextView">
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">@dimen/font_size_normal</item>
+        <item name="android:fontFamily">@font/shabnam</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <style name="Text_Bold" parent="android:Widget.TextView">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/font_size_normal</item>
+        <item name="android:fontFamily">@font/shabnam_bold</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <!--*************************************-->
+
+    <style name="Description_Normal" parent="android:Widget.TextView">
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">@dimen/font_size_tiny</item>
+        <item name="android:fontFamily">@font/shabnam</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <style name="Description_Bold" parent="android:Widget.TextView">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/font_size_tiny</item>
+        <item name="android:fontFamily">@font/shabnam_bold</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <!--*************************************-->
+
+    <style name="Tiny_Normal" parent="android:Widget.TextView">
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">@dimen/font_size_tiny_small</item>
+        <item name="android:fontFamily">@font/shabnam</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <style name="Tiny_Bold" parent="android:Widget.TextView">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/font_size_tiny_small</item>
+        <item name="android:fontFamily">@font/shabnam_bold</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+
+</resources>

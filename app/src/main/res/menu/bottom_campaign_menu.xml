@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_campain_back"
+        android:icon="@drawable/icon_back"
+        android:title="@string/back"/>
+
+    <item
+        android:id="@+id/menu_campain_archive"
+        android:icon="@drawable/icon_archive"
+        android:title="@string/reportcampin" />
+
+</menu>

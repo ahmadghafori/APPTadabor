@@ -1,0 +1,46 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+
+    <dimen name="border_size_news">2dp</dimen>
+    <dimen name="border_corners_news">10dp</dimen>
+
+    <dimen name="border_size_label">2dp</dimen>
+    <dimen name="border_corners_label">5dp</dimen>
+
+    <dimen name="border_corners_image_cermany_live">10dp</dimen>
+    <dimen name="border_corners_label_cermany_date">10dp</dimen>
+    <dimen name="border_corners_calendar">10dp</dimen>
+
+    <dimen name="border_corners_winer_info">10dp</dimen>
+    <dimen name="border_corners_winer_button_list">10dp</dimen>
+
+    <dimen name="border_corners_program_icon">10dp</dimen>
+
+    <dimen name="border_corners_charity_info">10dp</dimen>
+
+    <dimen name="border_corners_surah_title">5dp</dimen>
+    <dimen name="border_size_surah_title">3dp</dimen>
+    <dimen name="border_corners_surah_info_list">10dp</dimen>
+    <dimen name="border_corners_ayat_tools_down">4dp</dimen>
+    <dimen name="border_size_tools_stroke_2">5dp</dimen>
+    <dimen name="border_corners_ayat_tools_up">25dp</dimen>
+
+    <dimen name="border_corners_menu_down">200dp</dimen>
+
+
+    <dimen name="font_size_tiny_small">8dp</dimen>
+    <dimen name="font_size_tiny">10dp</dimen>
+    <dimen name="font_size_normal">12dp</dimen>
+    <dimen name="font_size_title">14dp</dimen>
+    <dimen name="font_size_big">16dp</dimen>
+
+    <dimen name="navigation_height">65dp</dimen>
+
+
+    <dimen name="icon_size_program">100dp</dimen>
+    <dimen name="pading_image_text_program">10dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient
+                android:angle="0"
+                android:startColor="@color/blue"
+                android:endColor="@color/purple"
+                android:gradientRadius="360"
+                android:type="linear">
+            </gradient>
+
+            <corners
+                android:topLeftRadius="@dimen/border_corners_news"
+                android:topRightRadius="@dimen/border_corners_news"/>
+        </shape>
+    </item>
+</layer-list>

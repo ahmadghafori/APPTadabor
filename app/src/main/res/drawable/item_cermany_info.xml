@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient
+                android:angle="0"
+                android:startColor="@color/blue"
+                android:endColor="@color/purple"
+                android:centerColor="@color/blue"
+                android:gradientRadius="360"
+                android:type="linear">
+            </gradient>
+
+            <corners android:radius="@dimen/border_corners_news"/>
+        </shape>
+    </item>
+    <item
+        android:bottom="@dimen/border_size_news"
+        android:left="@dimen/border_size_news"
+        android:right="@dimen/border_size_news"
+        android:top="@dimen/border_size_news">
+        <shape>
+            <corners android:radius="@dimen/border_corners_news"/>
+            <solid android:color="@color/white" />
+        </shape>
+    </item>
+</layer-list>

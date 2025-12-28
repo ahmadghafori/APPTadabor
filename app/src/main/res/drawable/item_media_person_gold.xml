@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- لایه سایه -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="1000000dp"/>
+            <solid android:color="#33000000"/> <!-- رنگ سایه با شفافیت -->
+            <padding android:bottom="8dp"/> <!-- فاصله برای ایجاد سایه از پایین -->
+        </shape>
+    </item>
+
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="1000000dp"/>
+            <stroke android:color="@color/yellow" android:width="@dimen/border_size_label"/>
+        </shape>
+    </item>
+</layer-list>

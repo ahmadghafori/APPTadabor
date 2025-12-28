@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/purple"/>
+            <corners
+                android:topRightRadius="@dimen/border_corners_winer_info"
+                android:bottomRightRadius="@dimen/border_corners_winer_info"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".ui.vitrin.VitrinFragment">
+
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingTop="@dimen/navigation_height"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingLeft="15dp"
+                android:paddingRight="15dp"
+                android:gravity="right|center"
+                android:layout_marginTop="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:gravity="right|center"
+                    android:text="گزیده ای از مراسمات"
+                    android:textColor="@color/black"
+                    style="@style/Text_Bold"/>
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerview_vitrin_story_list"
+                android:layout_width="wrap_content"
+                android:minWidth="500dp"
+                android:layout_height="120dp"
+                android:layout_marginTop="5dp"
+                android:scrollbars="horizontal"
+                android:orientation="horizontal"
+                android:paddingLeft="5dp"
+                tools:listitem="@layout/cardview_cermany_story"/>
+
+            <LinearLayout
+                android:id="@+id/LinearLayout_Frame_Slider_Puesh"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:layout_margin="10dp">
+
+                <androidx.viewpager2.widget.ViewPager2
+                    android:id="@+id/framelayout_Slider_Puesh"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:background="@android:color/transparent"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingLeft="15dp"
+                android:paddingRight="15dp"
+                android:gravity="right|center"
+                android:layout_marginTop="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:gravity="right|center"
+                    android:text="ندای روز"
+                    android:textColor="@color/black"
+                    style="@style/Text_Bold"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="right|center"
+                android:layout_marginTop="5dp"
+                android:paddingLeft="15dp"
+                android:paddingRight="15dp"
+                android:paddingBottom="10dp"
+                android:paddingTop="10dp">
+
+                <LinearLayout
+                    android:id="@+id/calldayclick"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:orientation="horizontal"
+                    android:gravity="left|center"
+                    android:layout_marginRight="5dp">
+
+                    <FrameLayout
+                        android:layout_width="66dp"
+                        android:layout_height="66dp">
+
+                        <!-- ویدیو کمی کوچک‌تر از قالب -->
+                        <com.google.android.exoplayer2.ui.PlayerView
+                            android:id="@+id/video_story_handsal"
+                            android:layout_width="62dp"
+                            android:layout_height="62dp"
+                            android:layout_gravity="center"
+                            android:background="@android:color/transparent"
+                            app:use_controller="false"
+                            app:resize_mode="fill"/>
+
+                        <!-- قالب لبه گرد با استروک -->
+                        <View
+                            android:layout_width="66dp"
+                            android:layout_height="66dp"
+                            android:layout_gravity="center"
+                            android:background="@drawable/item_story_handsel_video"/>
+
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:gravity="right|center_vertical"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/sentencesarabic"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:scrollbars="horizontal"
+                            android:orientation="horizontal"
+                            android:textColor="@color/black"
+                            android:textAlignment="textStart"
+                            android:gravity="right"
+                            android:layoutDirection="rtl"/>
+
+                        <TextView
+                            android:id="@+id/sentencespersian"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:scrollbars="horizontal"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="10dp"
+                            android:textColor="@color/black"
+                            android:textAlignment="textStart"
+                            android:gravity="right"
+                            android:layoutDirection="rtl"/>
+
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingLeft="15dp"
+                android:paddingRight="15dp"
+                android:gravity="right|center"
+                android:layout_marginTop="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:gravity="left|center"
+                    android:text="بیشتر"
+                    android:textColor="@color/black"
+                    style="@style/Description_Normal"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:gravity="right|center"
+                    android:text="آخرین اخبار تدبر"
+                    android:textColor="@color/black"
+                    style="@style/Text_Bold"/>
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerview_vitrin_news_list"
+                android:layout_width="wrap_content"
+                android:minWidth="500dp"
+                android:layout_height="280dp"
+                android:layout_marginTop="5dp"
+                android:scrollbars="horizontal"
+                android:orientation="horizontal"
+                android:paddingLeft="10dp"
+                tools:listitem="@layout/cardview_news_top"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="80dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:orientation="horizontal"
+                android:paddingLeft="15dp"
+                android:paddingRight="15dp"
+                android:gravity="right|center"
+                android:layout_marginTop="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:gravity="left|center"
+                    android:text="بیشتر"
+                    android:textColor="@color/black"
+                    style="@style/Description_Normal"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:gravity="right|center"
+                    android:text="آخرین آثار منتشر شده"
+                    android:textColor="@color/black"
+                    style="@style/Text_Bold"/>
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerview_vitrin_product_list"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:minWidth="500dp"
+                android:layout_height="390dp"
+                android:layout_marginTop="5dp"
+                android:scrollbars="horizontal"
+                android:orientation="horizontal"
+                android:paddingLeft="10dp"
+                tools:listitem="@layout/cardview_product_top"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="10dp"/>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</FrameLayout>

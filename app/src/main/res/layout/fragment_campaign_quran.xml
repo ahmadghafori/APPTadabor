@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".ui.notif.NotifFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingTop="@dimen/navigation_height"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/PanelSelectQuran"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center|right">
+
+                <TextView
+                    style="@style/Title_Bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="پویش قرائت قرآن"
+                    android:textColor="@color/black" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp"
+                android:layout_marginTop="10dp"
+                android:gravity="center|right">
+
+                <TextView
+                    android:id="@+id/Textviewtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="برای شرکت در پویش بر روی دکمه رزرو کلیک کنید"
+                    android:textColor="@color/black_opacity_60"
+                    style="@style/Text_Normal"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/ButtonReadPuehs"
+                    android:layout_width="200dp"
+                    android:layout_height="35dp"
+                    android:visibility="visible"
+                    android:textAlignment="center"
+                    android:layout_gravity="center"
+                    android:text="خوانده شده"
+                    style="@style/Title_Bold"
+                    android:background="@drawable/item_background_baner"/>
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerview_ayeh_list"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:minWidth="500dp"
+                android:layout_height="match_parent"
+                android:scrollbars="horizontal"
+                android:orientation="horizontal"
+                android:paddingBottom="80dp"
+                android:clipToPadding="false"
+                tools:listitem="@layout/cardview_quran_ayeh_item_noinfo"/>
+
+            <LinearLayout
+                android:id="@+id/loading_container"
+                android:layout_width="match_parent"
+                android:layout_height="35dp"
+                android:layout_marginTop="10dp"
+                android:gravity="center|left"
+                android:orientation="horizontal"
+                android:paddingLeft="5dp"
+                android:paddingRight="5dp">
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/counterpanel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:paddingLeft="5dp"
+                android:paddingRight="5dp">
+
+                <TextView
+                    style="@style/Title_Bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="تعداد آیات خود را مشخص کنید"
+                    android:textColor="@color/black" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_gravity="center"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/ButtonCountAyehDown"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_marginRight="20dp"
+                        android:background="@drawable/buttondownnumber"/>
+
+                    <TextView
+                        android:id="@+id/NumberYaeh"
+                        style="@style/Title_Bold"
+                        android:layout_width="50dp"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:text="3"
+                        android:textAlignment="center"
+                        android:layout_gravity="center"
+                        android:textColor="@color/black" />
+
+                    <ImageView
+                        android:id="@+id/ButtonCountAyehUP"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_marginLeft="20dp"
+                        android:background="@drawable/buttonupnnumber"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="20dp"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/ButtonGetPuehs"
+                    android:layout_width="130dp"
+                    android:layout_height="35dp"
+                    android:text="رزرو قرائت"
+                    style="@style/Title_Bold"
+                    android:background="@drawable/item_background_baner"/>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="90dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

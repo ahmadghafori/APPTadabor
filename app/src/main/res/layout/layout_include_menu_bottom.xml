@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:gravity="center_horizontal"
+tools:ignore="DisableBaselineAlignment,ContentDescription,UselessParent,UnusedAttribute,HardcodedText,SpUsage,UselessLeaf" >
+
+<RelativeLayout
+    android:id="@+id/RelativeLayout_Menu_Basket_Show"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:gravity="center_horizontal|top">
+
+    <ImageView
+        android:onClick="OnClick_Basket"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:background="@drawable/iconbasket"/>
+
+    <RelativeLayout
+        android:onClick="OnClick_Basket"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="28dp"
+            android:layout_height="25dp"
+            android:background="@drawable/basketeemety"/>
+
+        <TextView
+            android:id="@+id/TextView_Menu_Basket"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:background="@drawable/xml_radius_frame_iconbasket_full"
+            android:gravity="center"
+            android:textSize="10dp"
+            android:text="99"
+            android:textColor="#ffffff"/>
+
+    </RelativeLayout>
+
+</RelativeLayout>
+
+<LinearLayout
+    android:id="@+id/LinearLayout_Menu_Basket_Ok"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:gravity="center_horizontal|top">
+
+    <ImageView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:onClick="OnClick_Cash"
+        android:background="@drawable/iconok"/>
+
+</LinearLayout>
+
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:layout_marginTop="30dp"
+    android:background="@drawable/menue"
+    android:orientation="horizontal" >
+
+    <LinearLayout
+        android:onClick="OnClick_Profile"
+        android:layout_width="0dp"
+        android:layout_weight="0.20"
+        android:layout_height="match_parent"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:background="@drawable/icon_profile_white"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:onClick="OnClick_Search"
+        android:layout_width="0dp"
+        android:layout_weight="0.20"
+        android:layout_height="match_parent"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:background="@drawable/icon_search_white"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="0.20"
+        android:layout_height="match_parent"
+        android:gravity="center"/>
+
+    <LinearLayout
+        android:onClick="OnClick_Home"
+        android:layout_width="0dp"
+        android:layout_weight="0.20"
+        android:layout_height="match_parent"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:background="@drawable/icon_vitrin_white"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:onClick="OnClick_Category"
+        android:layout_width="0dp"
+        android:layout_weight="0.20"
+        android:layout_height="match_parent"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:background="@drawable/icon_program_white"/>
+
+    </LinearLayout>
+
+
+</LinearLayout>
+
+</RelativeLayout>

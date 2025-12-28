@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".program.Tadabor.Quran.ui.tadabor.QuranlistFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/navigation_height">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerview_quran_list"
+            android:layout_width="match_parent"
+            android:minWidth="500dp"
+            android:layout_height="match_parent"
+            android:scrollbars="horizontal"
+            android:orientation="horizontal"
+            android:paddingBottom="80dp"
+            android:clipToPadding="false"
+            tools:listitem="@layout/cardview_quran_sureh_item"/>
+
+    </LinearLayout>
+
+</FrameLayout>

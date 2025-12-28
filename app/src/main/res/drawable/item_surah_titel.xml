@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/purple"/>
+            <corners android:radius="@dimen/border_corners_surah_title"/>
+        </shape>
+    </item>
+    <item
+        android:bottom="@dimen/border_size_surah_title"
+        android:left="@dimen/border_size_surah_title"
+        android:right="@dimen/border_size_surah_title"
+        android:top="@dimen/border_size_surah_title">
+        <shape>
+            <corners android:radius="@dimen/border_corners_surah_title"/>
+            <solid android:color="@color/white" />
+        </shape>
+    </item>
+</layer-list>

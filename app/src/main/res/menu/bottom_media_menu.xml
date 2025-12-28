@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_media_back"
+        android:icon="@drawable/icon_back"
+        android:title="@string/back"/>
+
+    <item
+        android:id="@+id/menu_media_media"
+        android:icon="@drawable/icon_media"
+        android:title="@string/Media"/>
+
+    <item
+        android:id="@+id/menu_media_person"
+        android:icon="@drawable/icon_mdeia_person"
+        android:title="@string/Person" />
+
+    <item
+        android:id="@+id/menu_media_titel"
+        android:icon="@drawable/icon_mdeia_title"
+        android:title="@string/Titel" />
+
+    <item
+        android:id="@+id/menu_media_archive"
+        android:icon="@drawable/icon_archive"
+        android:title="@string/archive" />
+
+</menu>

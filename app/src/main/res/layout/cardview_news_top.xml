@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@android:color/transparent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/TopNewsCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="5dp"
+        app:cardBackgroundColor="@color/white">
+
+        <LinearLayout
+            android:id="@+id/LinearLayout_newsitem"
+            android:layout_width="230dp"
+            android:layout_height="270dp"
+            android:layout_margin="5dp"
+            android:background="@drawable/item_news_info"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:layout_gravity="center"
+                android:paddingRight="5dp"
+                android:paddingLeft="5dp"
+                android:paddingTop="5dp">
+
+                <ImageView
+                    android:id="@+id/imageview_carditem_news_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/item_image_news_info"
+                    android:src="@color/black"
+                    android:clipToOutline="true"
+                    android:scaleType="centerCrop" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/item_image_news_info"/>
+
+                <LinearLayout
+                    android:id="@+id/linerlayout_carditem_news_commingsoon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    android:paddingTop="5dp"
+                    android:paddingBottom="5dp"
+                    android:paddingLeft="10dp"
+                    android:paddingRight="10dp"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:background="@drawable/item_lable_commingsoon">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/commingsoon"
+                        android:textColor="@color/black"
+                        style="@style/Description_Normal"/>
+
+                    <ImageView
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:layout_marginLeft="4dp"
+                        android:background="@drawable/icon_watch_blcak"/>
+
+                </LinearLayout>
+
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingRight="10dp"
+                android:paddingLeft="10dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:layout_marginTop="1dp"
+                        android:layout_marginRight="5dp"
+                        android:background="@drawable/icon_watch_blcak"/>
+
+                    <TextView
+                        android:id="@+id/textview_carditem_news_date"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.35"
+                        android:layout_height="20dp"
+                        android:layout_marginTop="2dp"
+                        android:gravity="left|center_vertical"
+                        android:text="1403/04/29 13:20"
+                        android:lineSpacingExtra="4dp"
+                        android:paddingTop="2dp"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:textColor="@color/black"
+                        style="@style/Description_Normal"/>
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/textview_carditem_news_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="20dp"
+                    android:paddingTop="2dp"
+                    android:gravity="right|center_vertical"
+                    android:lineSpacingExtra="4dp"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:text="مراسم عزای حسینی"
+                    android:textColor="@color/black"
+                    style="@style/Description_Normal"/>
+
+                <TextView
+                    android:id="@+id/textview_carditem_news_des"
+                    android:layout_width="match_parent"
+                    android:padding="2dp"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:text="بلندمرتبه شاهی ز صدر زین افتاد؛ اگر غلط نکنم، عرش بر زمین افتاد"
+                    android:gravity="right"
+                    android:lineSpacingExtra="4dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:textColor="@color/black"
+                    style="@style/Text_Normal"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="20dp"
+                    android:layout_marginTop="2dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/textview_carditem_news_more"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.1"
+                        android:layout_height="20dp"
+                        android:gravity="center_vertical"
+                        android:text="..."
+                        android:textColor="@color/black"
+                        style="@style/Description_Bold"/>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="0.5"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal"
+                        android:gravity="right|center_vertical">
+
+                        <TextView
+                            android:id="@+id/textview_carditem_news_cermanyname"
+                            android:layout_width="0dp"
+                            android:layout_weight="0.35"
+                            android:layout_height="20dp"
+                            android:layout_marginRight="2dp"
+                            android:paddingRight="1dp"
+                            android:text="تدبر نیوز"
+                            android:lineSpacingExtra="4dp"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+                            android:textColor="@color/black"
+                            style="@style/Description_Normal"/>
+
+                        <de.hdodenhof.circleimageview.CircleImageView
+                            android:id="@+id/imageview_carditem_news_cermany"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:scaleType="centerCrop" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

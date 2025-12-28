@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".program.Media.ui.media.MediaMediaFragment">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+           <ScrollView
+               android:layout_width="match_parent"
+               android:layout_height="match_parent">
+
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="match_parent"
+                   android:orientation="vertical">
+
+                   <FrameLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="310dp"
+                       android:gravity="center"
+                       android:paddingTop="@dimen/navigation_height">
+
+                       <FrameLayout
+                           android:layout_width="match_parent"
+                           android:layout_height="match_parent"
+                           android:gravity="center_horizontal|top">
+
+                           <androidx.viewpager2.widget.ViewPager2
+                               android:id="@+id/framelayout_media_slider"
+                               android:layout_width="match_parent"
+                               android:orientation="vertical"
+                               android:background="@android:color/transparent"
+                               android:layout_height="222dp"/>
+
+                           <LinearLayout
+                               android:layout_width="match_parent"
+                               android:layout_marginLeft="20dp"
+                               android:layout_marginRight="20dp"
+                               android:paddingRight="20dp"
+                               android:layout_marginTop="10dp"
+                               android:orientation="vertical"
+                               android:gravity="right|center_vertical"
+                               android:background="@android:color/transparent"
+                               android:layout_height="222dp">
+
+                           </LinearLayout>
+
+                       </FrameLayout>
+
+                   </FrameLayout>
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:orientation="horizontal"
+                       android:paddingLeft="15dp"
+                       android:paddingRight="15dp"
+                       android:gravity="right|center"
+                       android:layout_marginTop="5dp">
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_weight="0.5"
+                           android:layout_height="wrap_content"
+                           android:gravity="left|center"
+                           android:text="بیشتر"
+                           android:textColor="@color/black"
+                           style="@style/Description_Normal"/>
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_weight="0.5"
+                           android:layout_height="wrap_content"
+                           android:gravity="right|center"
+                           android:text="تازه ترین ها"
+                           android:textColor="@color/black"
+                           style="@style/Text_Bold"/>
+
+                   </LinearLayout>
+
+                   <androidx.recyclerview.widget.RecyclerView
+                       android:id="@+id/recyclerview_media_top_media"
+                       android:layout_width="wrap_content"
+                       android:minWidth="500dp"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="5dp"
+                       android:scrollbars="horizontal"
+                       android:orientation="horizontal"
+                       android:paddingLeft="5dp"
+                       tools:listitem="@layout/cardview_media_topmedia"/>
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:orientation="horizontal"
+                       android:visibility="gone"
+                       android:paddingLeft="15dp"
+                       android:paddingRight="15dp"
+                       android:gravity="right|center"
+                       android:layout_marginTop="10dp">
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_weight="0.5"
+                           android:layout_height="wrap_content"
+                           android:gravity="right|center"
+                           android:text="رادیو"
+                           android:textColor="@color/black"
+                           style="@style/Text_Bold"/>
+
+                   </LinearLayout>
+
+                   <androidx.recyclerview.widget.RecyclerView
+                       android:id="@+id/recyclerview_media_radio_aduio"
+                       android:layout_width="wrap_content"
+                       android:visibility="gone"
+                       android:minWidth="500dp"
+                       android:layout_height="120dp"
+                       android:layout_marginTop="5dp"
+                       android:scrollbars="horizontal"
+                       android:orientation="horizontal"
+                       android:paddingLeft="5dp"
+                       tools:listitem="@layout/cardview_media_radio"/>
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:orientation="horizontal"
+                       android:paddingLeft="15dp"
+                       android:paddingRight="15dp"
+                       android:gravity="right|center"
+                       android:layout_marginTop="10dp">
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_weight="0.5"
+                           android:layout_height="wrap_content"
+                           android:gravity="left|center"
+                           android:text="بیشتر"
+                           android:textColor="@color/black"
+                           style="@style/Description_Normal"/>
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_weight="0.5"
+                           android:layout_height="wrap_content"
+                           android:gravity="right|center"
+                           android:text="صوت های یشنهادی"
+                           android:textColor="@color/black"
+                           style="@style/Text_Bold"/>
+
+                   </LinearLayout>
+
+                   <androidx.recyclerview.widget.RecyclerView
+                       android:id="@+id/recyclerview_media_suge_aduio"
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:scrollbars="vertical"
+                       android:orientation="horizontal"
+                       android:layout_marginTop="5dp"
+                       android:layout_marginBottom="10dp"
+                       android:paddingRight="10dp"
+                       android:paddingLeft="10dp"
+                       android:clipToPadding="false"
+                       tools:listitem="@layout/cardview_cermany_story"/>
+
+                   <View
+                       android:layout_width="match_parent"
+                       android:layout_height="80dp"/>
+
+               </LinearLayout>
+
+           </ScrollView>
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

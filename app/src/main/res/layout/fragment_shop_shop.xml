@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".program.Shop.ui.shoplist.ShopShopFragment">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:background="@color/white">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:gravity="center"
+                    android:paddingTop="@dimen/navigation_height">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center_horizontal|top">
+
+                        <androidx.viewpager2.widget.ViewPager2
+                            android:id="@+id/framelayout_shop_slider"
+                            android:layout_width="match_parent"
+                            android:orientation="vertical"
+                            android:background="@android:color/transparent"
+                            android:layout_height="222dp"/>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginRight="20dp"
+                            android:paddingRight="20dp"
+                            android:layout_marginTop="10dp"
+                            android:orientation="vertical"
+                            android:gravity="right|center_vertical"
+                            android:background="@android:color/transparent"
+                            android:layout_height="222dp">
+
+                        </LinearLayout>
+
+                    </FrameLayout>
+
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:gravity="right|center"
+                    android:layout_marginTop="5dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.5"
+                        android:layout_height="wrap_content"
+                        android:gravity="left|center"
+                        android:text="بیشتر"
+                        android:textColor="@color/black"
+                        style="@style/Description_Normal"/>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.5"
+                        android:layout_height="wrap_content"
+                        android:gravity="right|center"
+                        android:text="آخرین آثار منتشر شده"
+                        android:textColor="@color/black"
+                        style="@style/Text_Bold"/>
+
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerview_shop_product_hot"
+                    android:layout_width="wrap_content"
+                    android:minWidth="500dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:scrollbars="horizontal"
+                    android:orientation="horizontal"
+                    android:paddingLeft="10dp"
+                    tools:listitem="@layout/cardview_product_top"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:gravity="right|center"
+                    android:layout_marginTop="5dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.5"
+                        android:layout_height="wrap_content"
+                        android:gravity="left|center"
+                        android:text="بیشتر"
+                        android:textColor="@color/black"
+                        style="@style/Description_Normal"/>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.5"
+                        android:layout_height="wrap_content"
+                        android:gravity="right|center"
+                        android:text="گروه محصول"
+                        android:textColor="@color/black"
+                        style="@style/Text_Bold"/>
+
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerview_shop_product_group"
+                    android:layout_width="wrap_content"
+                    android:minWidth="500dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:scrollbars="horizontal"
+                    android:orientation="horizontal"
+                    android:paddingLeft="10dp"
+                    tools:listitem="@layout/cardview_shop_productgroup"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:gravity="right|center"
+                    android:layout_marginTop="5dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.5"
+                        android:layout_height="wrap_content"
+                        android:gravity="left|center"
+                        android:text="بیشتر"
+                        android:textColor="@color/black"
+                        style="@style/Description_Normal"/>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.5"
+                        android:layout_height="wrap_content"
+                        android:gravity="right|center"
+                        android:text="پرفروش ها"
+                        android:textColor="@color/black"
+                        style="@style/Text_Bold"/>
+
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerview_shop_product_bestsaler"
+                    android:layout_width="wrap_content"
+                    android:minWidth="500dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:scrollbars="horizontal"
+                    android:orientation="horizontal"
+                    android:paddingLeft="10dp"
+                    tools:listitem="@layout/cardview_product_top"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:gravity="right|center"
+                    android:layout_marginTop="5dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.5"
+                        android:layout_height="wrap_content"
+                        android:gravity="left|center"
+                        android:text="بیشتر"
+                        android:textColor="@color/black"
+                        style="@style/Description_Normal"/>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.5"
+                        android:layout_height="wrap_content"
+                        android:gravity="right|center"
+                        android:text="محصولات"
+                        android:textColor="@color/black"
+                        style="@style/Text_Bold"/>
+
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerview_shop_product_product"
+                    android:layout_width="wrap_content"
+                    android:minWidth="500dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:scrollbars="horizontal"
+                    android:orientation="horizontal"
+                    android:paddingLeft="10dp"
+                    tools:listitem="@layout/cardview_product_top"/>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"/>
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </androidx.core.widget.NestedScrollView>
+
+</FrameLayout>
